@@ -4,6 +4,8 @@
 
 ![Riunioni: Meetings rein, Zusammenfassung-Aufgaben-Protokolle raus](docs/screenshot-riunioni-de.png)
 
+![Riunioni-Demo: aufnehmen, Beschlüsse und Aufgaben, Protokoll, Übersicht — Schritt für Schritt](docs/demo-riunioni-de.gif)
+
 Web-App für **Transkription und Index von Meetings**: nimm auf oder importiere Audio, diktiere das Protokoll, erhalte Auto-Zusammenfassung, Aufgaben, Schlüsselwörter, formatiertes Protokoll (SRT/VTT/Markdown), Volltextsuche und Statistik. Alles bleibt auf deinem Gerät. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
 
 ## Funktionen
