@@ -4,6 +4,8 @@
 
 ![Riunioni: Reuniones dentro, resumen-acciones-actas fuera](docs/screenshot-riunioni-es.png)
 
+![Demo Riunioni: graba, decisiones y acciones, acta, panel — paso a paso](docs/demo-riunioni-es.gif)
+
 Web app para **transcripción e índice de reuniones**: graba o importa audio, dicta el acta, obtén resumen automático, acciones, palabras clave, acta formateada (SRT/VTT/Markdown), búsqueda de texto y estadísticas. Todo queda en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
