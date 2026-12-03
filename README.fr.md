@@ -4,6 +4,8 @@
 
 ![Riunioni: Réunions dedans, résumés-actions-comptes dehors](docs/screenshot-riunioni-fr.png)
 
+![Démo Riunioni : enregistrez, décisions et actions, compte-rendu, tableau — pas à pas](docs/demo-riunioni-fr.gif)
+
 Web app pour **transcription et index des réunions** : enregistre ou importe l’audio, dicte le compte-rendu, obtiens résumé auto, actions, mots-clés, compte-rendu formaté (SRT/VTT/Markdown), recherche plein texte et stats. Tout reste sur ton appareil. Tourne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
 
 ## Fonctionnalités
