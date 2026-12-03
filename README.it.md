@@ -4,6 +4,8 @@
 
 ![Riunioni: Riunioni dentro, riassunti-azioni-verbali fuori](docs/screenshot-riunioni-it.png)
 
+![Demo Riunioni: registra, decisioni e azioni, verbale, cruscotto — passo passo](docs/demo-riunioni-it.gif)
+
 Web app per **trascrizione e indicizzazione riunioni**: registra o importa audio, detta il verbale, ottieni riassunto automatico, punti d’azione, parole chiave, verbale formattato (SRT/VTT/Markdown), ricerca full-text e statistiche. Tutto resta sul tuo dispositivo. Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
