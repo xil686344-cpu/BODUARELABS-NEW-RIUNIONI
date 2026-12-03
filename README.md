@@ -4,6 +4,8 @@
 
 ![Riunioni: Meetings in, summaries-actions-minutes out](docs/screenshot-riunioni-en.png)
 
+![Riunioni demo: record, decisions and actions, minutes, dashboard — step by step](docs/demo-riunioni-en.gif)
+
 Web app for **meeting transcription and index**: record or import audio, dictate minutes, get automatic summary, action items, keywords, formatted minutes export (SRT/VTT/Markdown), full-text search and stats. All data stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
